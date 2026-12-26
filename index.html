@@ -1,71 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LocalPDF Companion</title>
-    <style>
-      body {
-        width: 300px;
-        margin: 0;
-        font-family: 'Inter', sans-serif;
-        background: #0a0a0c;
-        color: white;
-        overflow: hidden;
-      }
-      .container {
-        padding: 20px;
-        background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.01));
-        border-bottom: 1px solid rgba(255,255,255,0.1);
-      }
-      h2 {
-        margin: 0 0 10px;
-        font-size: 18px;
-        font-weight: 600;
-        background: linear-gradient(to right, #fff, #999);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-      p {
-        font-size: 12px;
-        color: #888;
-        line-height: 1.5;
-      }
-      .footer {
-        padding: 15px 20px;
-        font-size: 11px;
-        color: #555;
-        display: flex;
-        justify-content: space-between;
-      }
-      .btn {
-        display: block;
-        width: 100%;
-        padding: 10px;
-        background: rgba(255,255,255,0.1);
-        border: 1px solid rgba(255,255,255,0.2);
-        color: white;
-        text-align: center;
-        text-decoration: none;
-        border-radius: 8px;
-        font-size: 13px;
-        margin-top: 15px;
-        transition: background 0.2s;
-      }
-      .btn:hover {
-        background: rgba(255,255,255,0.2);
-      }
-    </style>
-  </head>
-  <body>
-    <div class="container">
-      <h2>LocalPDF Companion</h2>
-      <p>Your Private Sanctuary for PDF processing. Files never leave your device.</p>
-      <a href="https://localpdf.online" target="_blank" class="btn">Open Web App</a>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalPDF</title>
+</head>
+
+<body class="popup">
+  <div class="popup-inner">
+    <header class="hd">
+      <img class="hd-logo" src="/logo.png" alt="" width="28" height="28" />
+      <div class="hd-text">
+        <h1 class="hd-title">LocalPDF</h1>
+        <div class="hd-sub">Private PDF Companion</div>
+      </div>
+      <span class="ver" id="version"></span>
+    </header>
+
+    <section class="doc-card card" id="doc-card" aria-live="polite"></section>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="open-panel" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="16" rx="2" />
+          <path d="M15 4v16" />
+        </svg>
+        Open side panel
+      </button>
+      <button class="btn" id="open-studio" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 4h6v6M20 4l-9 9" />
+          <path d="M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4" />
+        </svg>
+        Open Studio
+      </button>
     </div>
-    <div class="footer">
-      <span>v2.0.0</span>
-      <span>Privacy First</span>
+
+    <div class="hint" id="hint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 11v6M12 7h.01" />
+      </svg>
+      <span><b>Right-click</b> a PDF link on any page → <b>Open in LocalPDF</b></span>
     </div>
-  </body>
+
+    <footer class="ft">
+      <span class="ft-privacy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6z" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+        Files never leave your device
+      </span>
+      <a href="https://localpdf.online" target="_blank" rel="noreferrer">localpdf.online</a>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/popup/index.ts"></script>
+</body>
+
 </html>

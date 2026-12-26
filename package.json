@@ -1,12 +1,12 @@
 {
     "name": "localpdf-extension",
     "private": true,
-    "version": "2.0.0",
+    "version": "3.0.0",
     "type": "module",
     "scripts": {
         "dev": "vite",
         "build": "vite build",
-        "package": "npm run build && zip -r localpdf-extension-v2.0.0.zip dist",
+        "package": "npm run build && zip -r localpdf-extension-v3.0.0.zip dist",
         "preview": "vite preview"
     },
     "devDependencies": {

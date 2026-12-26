@@ -1,12 +1,15 @@
-# LocalPDF Companion - v2.0.0
+# LocalPDF Companion - v3.0.0
 
-Privacy-first PDF tools directly in your browser. Files never leave your device.
+Privacy-first PDF tools directly in your browser. Files are processed in your browser and never uploaded by the extension.
 
 ## Features
 
-- **Privacy-First**: All processing is done locally in your browser.
-- **Seamless Integration**: Quickly open files from the browser in the LocalPDF web app.
-- **Lightweight**: Minimal performance impact.
+- **Side panel**: see the PDF in the current tab and jump to a tool in one click.
+- **Popup launcher**: open the side panel or LocalPDF Studio from the toolbar.
+- **PDF page button**: the LocalPDF button on a PDF page opens a flower of tool shortcuts (Compress, Sign, Add text, Whiteout, OCR, Open Studio).
+- **Studio handoff**: tools open `localpdf.online/app/studio` in a new tab and attach the current PDF automatically.
+- **Privacy-first**: the extension does not send files to a server; the handoff only moves the file inside your browser.
+- **Lightweight**: minimal performance impact.
 
 ## Installation
 
@@ -30,10 +33,13 @@ Privacy-first PDF tools directly in your browser. Files never leave your device.
    - Click "Load unpacked" and select the `dist` folder.
    - **IMPORTANT**: If you want to use the extension with local files, click "Details" and enable **"Allow access to file URLs"**.
 
+Local PDFs (`file://`) are handed to Studio through a short-lived offscreen document (Chrome cannot fetch `file://` from the service worker). If file URL access is off, the extension tells you instead of opening an empty Studio tab.
+
 ## Development
 
 - `npm run dev`: Start development server (for popup UI)
 - `npm run build`: Build the extension for production
+- `npm run package`: Build and zip the extension for the Chrome Web Store
 
 ## License
 

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalPDF — Side panel</title>
+</head>
+
+<body class="panel">
+  <div class="panel-inner">
+    <header class="hd">
+      <img class="hd-logo" src="/logo.png" alt="" width="28" height="28" />
+      <div class="hd-text">
+        <h1 class="hd-title">LocalPDF</h1>
+        <div class="hd-sub">Private PDF Companion</div>
+      </div>
+      <span class="ver" id="version"></span>
+    </header>
+
+    <section class="doc-card card" id="doc-card" aria-live="polite"></section>
+
+    <div class="panel-body" id="panel-body"></div>
+
+    <div class="spacer"></div>
+
+    <footer class="ft">
+      <span class="ft-privacy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6z" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+        Files stay on this device
+      </span>
+      <span class="ver" id="version-foot"></span>
+    </footer>
+  </div>
+
+  <input id="file-picker" type="file" accept="application/pdf" hidden />
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script type="module" src="/src/sidepanel/index.ts"></script>
+</body>
+
+</html>

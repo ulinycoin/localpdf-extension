@@ -1,19 +1,29 @@
 {
     "manifest_version": 3,
     "name": "LocalPDF - Private PDF Companion",
-    "version": "2.0.0",
+    "version": "3.0.0",
+    "minimum_chrome_version": "116",
     "homepage_url": "https://localpdf.online",
     "description": "Privacy-first PDF tools directly in your browser.",
     "permissions": [
         "activeTab",
         "storage",
-        "contextMenus"
+        "contextMenus",
+        "sidePanel",
+        "offscreen"
     ],
     "host_permissions": [
-        "<all_urls>"
+        "https://*/*.pdf*",
+        "http://*/*.pdf*",
+        "https://localpdf.online/*",
+        "file:///*"
     ],
     "action": {
-        "default_popup": "index.html"
+        "default_popup": "index.html",
+        "default_title": "LocalPDF"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
     },
     "background": {
         "service_worker": "src/background/index.js",
@@ -36,16 +46,5 @@
         "16": "icon16.png",
         "48": "icon48.png",
         "128": "icon128.png"
-    },
-    "web_accessible_resources": [
-        {
-            "resources": [
-                "assets/*",
-                "logo.png"
-            ],
-            "matches": [
-                "<all_urls>"
-            ]
-        }
-    ]
+    }
 }
