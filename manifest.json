@@ -1,10 +1,10 @@
 {
     "manifest_version": 3,
-    "name": "LocalPDF - Private PDF Companion",
-    "version": "3.0.0",
+    "name": "LocalPDF - PDF Tools: Compress, Sign, OCR",
+    "version": "3.0.1",
     "minimum_chrome_version": "116",
-    "homepage_url": "https://localpdf.online",
-    "description": "Privacy-first PDF tools directly in your browser.",
+    "homepage_url": "https://localpdf.online/chrome-extension",
+    "description": "Compress, sign, edit and OCR PDFs in Chrome — no uploads. Private PDF tools that run in your browser.",
     "permissions": [
         "activeTab",
         "storage",

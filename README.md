@@ -1,6 +1,6 @@
-# LocalPDF Companion - v3.0.0
+# LocalPDF Companion - v3.0.1
 
-Privacy-first PDF tools directly in your browser. Files are processed in your browser and never uploaded by the extension.
+Compress, sign, edit and OCR PDFs in Chrome — no uploads. Private PDF tools that run in your browser. Files are processed in your browser and never uploaded by the extension.
 
 ## Features
 
